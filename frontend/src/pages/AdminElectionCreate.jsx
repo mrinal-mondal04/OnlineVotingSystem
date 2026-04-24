@@ -32,7 +32,7 @@ const AdminElectionCreate = () => {
     try {
       setLoading(true); // 🔥 disable button
 
-      await axios.post("http://localhost:5000/api/elections/create", {
+      await axios.post("https://onlinevotingsystem-bfbf.onrender.com/api/elections/create", {
         name: electionName.trim(),
         candidates: candidates.map((c) => ({ name: c })),
       });

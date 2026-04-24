@@ -9,7 +9,7 @@ const AdminElection = () => {
   // ✅ Fetch elections from backend
   const fetchElections = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/elections");
+      const res = await axios.get("https://onlinevotingsystem-bfbf.onrender.com/api/elections");
       setElections(res.data);
     } catch (err) {
       console.error(err);
@@ -23,7 +23,7 @@ const AdminElection = () => {
   // ✅ Stop election (backend)
   const stopElection = async (id) => {
     try {
-      await axios.put(`http://localhost:5000/api/elections/stop/${id}`);
+      await axios.put(`https://onlinevotingsystem-bfbf.onrender.com/api/elections/stop/${id}`);
       fetchElections(); // refresh UI
     } catch (err) {
       console.error(err);

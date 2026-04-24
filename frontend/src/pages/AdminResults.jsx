@@ -7,7 +7,7 @@ const AdminResults = () => {
   useEffect(() => {
   const fetchData = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/admin/results");
+      const res = await axios.get("https://onlinevotingsystem-bfbf.onrender.com/api/admin/results");
       console.log("API DATA:", res.data);
       setResults(res.data);
     } catch (err) {

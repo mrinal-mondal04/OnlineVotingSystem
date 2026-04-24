@@ -28,7 +28,7 @@ const QR = () => {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/api/auth/verify-qr",
+        "https://onlinevotingsystem-bfbf.onrender.com/api/auth/verify-qr",
         {
           token: token,
         }

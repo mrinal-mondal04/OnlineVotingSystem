@@ -18,7 +18,7 @@ const Elections = () => {
         if (!voterId) return;
 
         // ✅ fetch elections
-        const res = await axios.get("http://localhost:5000/api/elections");
+        const res = await axios.get("https://onlinevotingsystem-bfbf.onrender.com/api/elections");
         setElections(res.data);
 
         // ✅ check voted status
@@ -26,7 +26,7 @@ const Elections = () => {
 
         for (let el of res.data) {
           const voteRes = await axios.get(
-            `http://localhost:5000/api/votes/check?electionId=${el._id}&voterId=${voterId}`
+            `https://onlinevotingsystem-bfbf.onrender.com/api/votes/check?electionId=${el._id}&voterId=${voterId}`
           );
 
           map[el._id] = voteRes.data.voted;

@@ -31,7 +31,7 @@ const Voting = () => {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/api/votes/vote",
+        "https://onlinevotingsystem-bfbf.onrender.com/api/votes/vote",
         {
           electionId: election._id,
           candidateId: selected,
